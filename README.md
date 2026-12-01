@@ -21,6 +21,7 @@ This is not a production project but a knowledge base + playground.
 - [Variables](notes/variables.md)  
 - [Packages](notes/packages.md) 
 - [Contracts & Exposures](notes/contracts-and-exposures.md)  
+- [Column-Level Lineage](notes/column-lineage.md)  
 - [Performance](notes/performance.md)  
 - [Best Practices](notes/best_practices.md)  
 - [CI/CD](notes/cicd.md)  
